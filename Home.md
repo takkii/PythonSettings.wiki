@@ -1,1 +1,1 @@
-Welcome to the PythonSettings wiki!
+Welcome to the PythonSettings [wiki]()!
