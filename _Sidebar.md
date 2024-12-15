@@ -1,1 +1,1 @@
-_I won't let defeat end. I won't give up, no matter how many times._
+_Even if you lose, you keep on standing up._
