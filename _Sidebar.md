@@ -1,1 +1,1 @@
-SublimeDebugger Python Setting File.
+_I won't let defeat end. I won't give up, no matter how many times._
